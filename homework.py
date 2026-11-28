@@ -138,4 +138,26 @@ lessons = [
 
     """🇮🇹 ӨДӨР 22/30: МЭРГЭЖИЛ БА ИРЭЭДҮЙ
 1️⃣ Киноны ишлэл: «Costruisci il tuo futuro con le tue mani.» (Ирээдүйгээ өөрийн гараар бүтээ.)
-2️⃣ Яриа: Cosa vuoi fare da grande? - Voglio diventare un ingegnere / un medico. (Том болоод ямар хүн болох вэ? - Инженер / эмч болмоор байна.)
+2️⃣ name: Daily Italian Email
+
+on:
+  schedule:
+    # Өдөр 15:00 (UTC 07:00) болон Орой 20:00 (UTC 12:00)
+    - cron: '0 7,12 * * *'
+  workflow_dispatch:
+
+jobs:
+  send-email:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run script
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_PASS: ${{ secrets.GMAIL_PASS }}
+        run: python homework.py
+
