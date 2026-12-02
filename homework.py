@@ -193,8 +193,10 @@ lessons = [
 ]
 
 # Өнөөдрийн хичээлийг сонгох
-day_index = (datetime.date.today().timetuple().tm_yday) % len(lessons)
+day_index = (datetime.date.today() - datetime.date(2026, 12, 2)).days % len(lessons)
 today_lesson = lessons[day_index]
+
+
 
 # Имэйл бэлтгэх болон илгээх
 msg = MIMEText(today_lesson, "plain", "utf-8")
