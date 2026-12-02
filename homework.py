@@ -134,30 +134,77 @@ lessons = [
 1️⃣ Киноны ишлэл: «Chi non risica non rosica.» (Эрсдэл хийдэггүй хүн амжилтад хүрдэггүй.)
 2️⃣ Давтах: Essere, Avere хоёр үйл үгийн хувирлыг цээжээр бич.
 3️⃣ Сонсгол: YouTube дээр татсан итали киноны 1 хэсгийг үзээд таньсан 10 үгээ тэмдэглэ.
-4️⃣ Дасгал: Өөрийн тухай 8 өгүүлбэртэй бүтэн танилцуулга зохио.""",
+
+    4️⃣ Дасгал: Өөрийн тухай 8 өгүүлбэртэй бүтэн эссэ бич.""",
 
     """🇮🇹 ӨДӨР 22/30: МЭРГЭЖИЛ БА ИРЭЭДҮЙ
-1️⃣ Киноны ишлэл: «Costruisci il tuo futuro con le tue mani.» (Ирээдүйгээ өөрийн гараар бүтээ.)
-2️⃣ name: Daily Italian Email
+1️⃣ Киноны ишлэл: «Costruisci il tuo futuro con passione.» (Ирээдүйгээ хүсэл тэмүүллээр бүтээ.)
+2️⃣ Яриа: Che lavoro fai? – Sono studente / ingegnere. (Чи ямар ажил хийдэг вэ? – Би оюутан / инженер.)
+3️⃣ Зурах 4 үг: 🔵 il lavoro (ажил), 🔴 la professione (мэргэжил), 🔵 il medico (эмч), 🔴 l'insegnante (багш).
+4️⃣ Дасгал: Мөрөөдлийнхөө мэргэжлийн тухай 5 өгүүлбэр бич.""",
 
-on:
-  schedule:
-    # Өдөр 15:00 (UTC 07:00) болон Орой 20:00 (UTC 12:00)
-    - cron: '0 7,12 * * *'
-  workflow_dispatch:
+    """🇮🇹 ӨДӨР 23/30: ЭРҮҮЛ МЭНД БА БИЕИЙН БАЙДАЛ
+1️⃣ Киноны ишлэл: «La salute è la prima ricchezza.» (Эрүүл мэнд бол хамгийн эхний баялаг.)
+2️⃣ Яриа: Come ti senti oggi? – Mi sento bene, grazie. (Өнөөдөр бие чинь ямар байна? – Сайн байна, баярлалаа.)
+3️⃣ Зурах 4 үг: 🔴 la testa (толгой), 🔵 il cuore (зүрх), 🔴 la medicina (эм), 🔵 l'ospedale (эмнэлэг).
+4️⃣ Дасгал: Биеийн эрхтнүүдийг италиар нэрлэж цээжил.""",
 
-jobs:
-  send-email:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Run script
-        env:
-          GMAIL_USER: ${{ secrets.GMAIL_USER }}
-          GMAIL_PASS: ${{ secrets.GMAIL_PASS }}
-        run: python homework.py
+    """🇮🇹 ӨДӨР 24/30: БАЙГАЛЬ БА ЦАГ АГААР
+1️⃣ Киноны ишлэл: «Dopo la pioggia viene sempre il sereno.» (Борооны дараа заавал цэлмэг тэнгэр ирдэг.)
+2️⃣ Яриа: Che tempo fa oggi? – Fa molto caldo / freddo. (Өнөөдөр цаг агаар ямар байна? – Их халуун / хүйтэн байна.)
+3️⃣ Зурах 4 үг: 🔵 il sole (нар), 🔴 la pioggia (бороо), 🔵 il vento (салхи), 🔴 la neve (цас).
+4️⃣ Дасгал: 4 улирлын тухай тус бүр 2 өгүүлбэр зохио.""",
 
+    """🇮🇹 ӨДӨР 25/30: ХУВЦАС БА ЗАГВАР
+1️⃣ Киноны ишлэл: «L'eleganza è la sola bellezza che non sfiorisce mai.» (Дэгжин байдал бол хэзээ ч гандашгүй цорын ганц гоо үзэсгэлэн.)
+2️⃣ Яриа: Quanto costa questa giacca? – Costa cinquanta euro. (Энэ хүрэм ямар үнэтэй вэ? – Тавин евро.)
+3️⃣ Зурах 4 үг: 🔴 la camicia (цамц), 🔵 i pantaloni (өмд), 🔴 le scarpe (гутал), 🔵 il cappotto (пальто).
+4️⃣ Дасгал: Өнөөдөр өмссөн хувцсаа өнгөтэй нь хамт тайлбарла.""",
+
+    """🇮🇹 ӨДӨР 26/30: ТЕХНОЛОГИ БА ИНТЕРНЭТ
+1️⃣ Киноны ишлэл: «Il futuro appartiene a chi crede nei propri sogni.» (Ирээдүй өөрийн мөрөөдөлдөө итгэдэг хүмүүст хамаарна.)
+2️⃣ Яриа: Hai la password del Wi-Fi? – Sì, eccola! (Танд Wi-Fi нууц үг байна уу? – Тийм ээ, энэ байна!)
+3️⃣ Зурах 4 үг: 🔵 il computer (компьютер), 🔴 la rete (сүлжээ), 🔵 il messaggio (зурвас), 🔴 l'applicazione (апп).
+4️⃣ Дасгал: Өдөр тутам ашигладаг 5 технологийн үгээр өгүүлбэр зохио.""",
+
+    """🇮🇹 ӨДӨР 27/30: УРЛАГ БА СОЁЛ
+1️⃣ Киноны ишлэл: «L'arte scuote dall'anima la polvere accumulata nella vita di tutti i giorni.» (Урлаг өдөр тутмын амьдралын тоосыг сэтгэлээс гөвдөг.)
+2️⃣ Яриа: Ti piace la musica italiana? – Sì, moltissimo! (Чамд итали хөгжим таалагддаг уу? – Тийм ээ, маш их!)
+3️⃣ Зурах 4 үг: 🔴 la musica (хөгжим), 🔵 il quadro (уран зураг), 🔴 il teatro (театр), 🔵 il libro (ном).
+4️⃣ Дасгал: Дуртай кино эсвэл номынхоо тухай 5 өгүүлбэр бич.""",
+
+    """🇮🇹 ӨДӨР 28/30: БАЯР ЁСЛОЛ БА УЛАМЖЛАЛ
+1️⃣ Киноны ишлэл: «La vita è una festa, vivila con gioia.» (Амьдрал бол баяр цэнгэл, түүнийг баяр хөөртэйгөөр туул.)
+2️⃣ Яриа: Buon compleanno! Tanti auguri! (Төрсөн өдрийн мэнд хүргэе! Сайн сайхныг хүсье!)
+3️⃣ Зурах 4 үг: 🔴 la festa (баяр), 🔵 il regalo (бэлэг), 🔴 la torta (бялуу), 🔵 gli amici (найзууд).
+4️⃣ Дасгал: Дуртай баяраа хэрхэн тэмдэглэдэг тухайгаа бич.""",
+
+    """🇮🇹 ӨДӨР 29/30: ИРЭЭДҮЙ ЦАГ (FUTURO SEMPLICE)
+1️⃣ Киноны ишлэл: «Domani è un altro giorno.» (Маргааш бол өөр нэгэн өдөр.)
+2️⃣ Яриа: Cosa farai domani? – Andrò a studiare in biblioteca. (Маргааш юу хийх вэ? – Номын санд хичээлээ хийнэ.)
+3️⃣ Зурах 4 үг: 🔵 domani (маргааш), 🔴 la prossima settimana (ирэх долоо хоног), 🔵 il viaggio (аялал), 🔴 il progetto (төлөвлөгөө).
+4️⃣ Дасгал: Ирэх долоо хоногт хийх 5 төлөвлөгөөгөө ирээдүй цагаар бич.""",
+
+    """🇮🇹 ӨДӨР 30/30: ТӨГСГӨЛ БА ДҮГНЭЛТ
+1️⃣ Киноны ишлэл: «Chi ben comincia è a metà dell'opera.» (Сайн эхэлсэн ажил талдаа орсонтой адил.)
+2️⃣ Яриа: Complimenti! Hai finito il corso di 30 giorni! (Баяр хүргэе! Чи 30 өдрийн хичээлээ дуусгалаа!)
+3️⃣ Зурах 4 үг: 🔵 il successo (амжилт), 🔴 la vittoria (ялалт), 🔵 il traguardo (бариа/зорилго), 🔴 la felicità (аз жаргал).
+4️⃣ Дасгал: 30 хоногт сурсан зүйлсээ дүгнэж италиар 10 өгүүлбэр бич."""
+]
+
+# Өнөөдрийн хичээлийг сонгох
+day_index = (datetime.date.today().timetuple().tm_yday) % len(lessons)
+today_lesson = lessons[day_index]
+
+# Имэйл бэлтгэх болон илгээх
+msg = MIMEText(today_lesson, "plain", "utf-8")
+msg["Subject"] = f"🇮🇹 Өнөөдрийн Итали хэлний даалгавар (Өдөр {day_index + 1}/30)"
+msg["From"] = GMAIL_USER
+msg["To"] = GMAIL_USER
+
+with smtplib.SMTP_SSL("smtp." + "gmail.com", 465) as server:
+
+    server.login(GMAIL_USER, GMAIL_PASS)
+    server.send_message(msg)
+
+print("Амжилттай илгээлээ!")
